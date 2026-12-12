@@ -1,5 +1,7 @@
 # Ezkielyna plugins for Claude Code
 
+[![Powered by Ezkielyna API](https://ezkielyna.store/badge/powered-by-ezkielyna.svg)](https://ezkielyna.store/)
+
 A small [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces). Everything here is MIT licensed and open source.
 
 | Plugin | What it adds | API key |
